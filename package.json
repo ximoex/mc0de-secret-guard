@@ -1,0 +1,45 @@
+{
+  "name": "mc0de-secret-guard",
+  "version": "1.0.4",
+  "description": "mC0de Secret Guard — Local secret and credential exposure scanner",
+  "author": "mC0de",
+  "homepage": "https://mc0de.com/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ximoex/mc0de-secret-guard.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ximoex/mc0de-secret-guard/issues"
+  },
+  "main": "mc0de-secret-guard.cjs",
+  "bin": {
+    "mc0de-secret-guard": "./mc0de-secret-guard.cjs"
+  },
+  "files": [
+    "mc0de-secret-guard.cjs",
+    "README.md",
+    "LICENSE.txt"
+  ],
+  "scripts": {
+    "start": "node mc0de-secret-guard.cjs",
+    "test": "node test.cjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "keywords": [
+    "mc0de",
+    "cli",
+    "nodejs",
+    "developer-tools",
+    "secret-guard",
+    "secret",
+    "guard",
+    "secret-scan",
+    "credentials",
+    "api-keys",
+    "security",
+    "offline"
+  ]
+}
